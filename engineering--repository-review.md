@@ -1,4 +1,6 @@
-# Deliverable audit — IA Curriculum
+# Historical deliverable audit — IA Curriculum
+
+This is an earlier audit snapshot, not a current readiness certification. Test counts, coverage, and implementation details below describe that review. See [current architecture](https://github.com/p-donoso/ia-curriculum/wiki/engineering--architecture), [test coverage](https://github.com/p-donoso/ia-curriculum/wiki/engineering--test-coverage), and [roadmap](https://github.com/p-donoso/ia-curriculum/wiki/product--roadmap) for maintained status.
 
 **Verdict:** ship-ready (**8/10**)
 **Baseline comparison:** better than the ~2/10 reference — working product flows, real unit and browser tests, and an OSS-ready repository structure.

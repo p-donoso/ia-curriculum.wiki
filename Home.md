@@ -25,4 +25,4 @@ Guides are grouped by purpose. Start with the [visual walkthrough](https://githu
 - [Release checklist](https://github.com/p-donoso/ia-curriculum/wiki/guides--release)
 - [Open-source readiness](https://github.com/p-donoso/ia-curriculum/wiki/guides--open-source-readiness)
 
-- [Publicación automática de la wiki](https://github.com/p-donoso/ia-curriculum/wiki/guides--wiki)
+- [Automatic wiki publication](https://github.com/p-donoso/ia-curriculum/wiki/guides--wiki)
